@@ -1,0 +1,29 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 1,
+            "passed": 1,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783564940.9341347,
+            "stop": 1783564940.945213
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report",
+                "status": "passed",
+                "duration": 0.0005626269999083888,
+                "start": 1783564940.9428988,
+                "stop": 1783564940.9442706,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
